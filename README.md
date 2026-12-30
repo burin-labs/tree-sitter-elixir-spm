@@ -16,4 +16,5 @@ Then add `TreeSitterElixir` as a dependency of your target.
 
 ## License
 
-MIT
+The vendored grammar and the package wrapper are Apache-2.0 (see [`LICENSE`](LICENSE), from upstream).
+The generated parser files in `src/` are MIT; [`NOTICE`](NOTICE), from upstream, lists every holder.
